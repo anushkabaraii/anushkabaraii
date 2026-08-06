@@ -79,12 +79,6 @@ HTML | CSS | Node.js
 
 ---
 
-## 📊 GitHub Stats
-
-![Anushka's GitHub stats](https://github-readme-stats.vercel.app/api?username=anushkabaraii&show_icons=true&theme=tokyonight)
-
----
-
 ## 🔥 GitHub Streak
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anushkabaraii&theme=tokyonight)
